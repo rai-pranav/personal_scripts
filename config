@@ -1,0 +1,8 @@
+Host popeye
+     Port 61022
+     ControlPath ~/.ssh/sockets/.%r@%h:%p
+     ControlMaster auto
+     ServerAliveInterval 100
+     User prai1
+     HostName popeye.flatironinstitute.org
+     IdentityFile ~/.ssh/id_ed25519
